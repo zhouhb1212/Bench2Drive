@@ -1,1 +1,23 @@
 __pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# 模型文件（符号链接）
+Bench2DriveZoo
+
+# 评估结果输出
+eval.json
+*.zip
+
+# Claude Code 本地配置
+CLAUDE.md
+
+# 本地测试/调试脚本
+tools/dry_run_test.py
+tools/extract_parked_obstacle_routes.py
+tools/generate_multi_view_video.py
+
+# IDE
+.vscode/
+.idea/
